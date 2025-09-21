@@ -1,0 +1,5 @@
+{
+  "name": "AI Career & Skills Advisor",
+  "description": "An AI-driven platform that maps a student’s skills from their resume, recommends career paths with personalized learning plans, and analyzes job descriptions to identify skill gaps.",
+  "requestFramePermissions": []
+}
